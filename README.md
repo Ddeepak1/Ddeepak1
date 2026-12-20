@@ -26,6 +26,7 @@ https://github.com/Ddeepak1/Windows-SOC-Event-Triage-Playbook
 - **Endpoint Vulnerability Assessment Lab** — Scanned isolated Windows/Linux VMs using Nmap and Tenable Nessus Essentials, prioritizing findings by CVSS score.
 - **Windows Brute-Force Detection Lab** — Simulated RDP/SMB login attempts against a target VM and verified `4625` / `4624` logon telemetry.
 
+https://github.com/Ddeepak1/SMB-BruteForce-SOC-Detection
 ---
 
 ## Core Stack
