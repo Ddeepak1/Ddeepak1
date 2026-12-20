@@ -20,6 +20,9 @@ Open to immediate L1 SOC Analyst, Junior Security Analyst, and Trainee roles (MS
 https://github.com/Ddeepak1/MITM-DNS-Spoofing-Forensics-Playbook
 
 - **Automated SOC Triage Pipeline** — PowerShell scripts (`parse_events`, `run_ai_triage.ps1`) to parse Windows Event IDs `4624`/`4625` in a VirtualBox lab and generate structured Markdown incident reports.
+
+https://github.com/Ddeepak1/Windows-SOC-Event-Triage-Playbook
+
 - **Endpoint Vulnerability Assessment Lab** — Scanned isolated Windows/Linux VMs using Nmap and Tenable Nessus Essentials, prioritizing findings by CVSS score.
 - **Windows Brute-Force Detection Lab** — Simulated RDP/SMB login attempts against a target VM and verified `4625` / `4624` logon telemetry.
 
