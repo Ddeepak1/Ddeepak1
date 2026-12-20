@@ -15,6 +15,7 @@ Open to immediate L1 SOC Analyst, Junior Security Analyst, and Trainee roles (MS
 ---
 
 ## Featured Labs & Proof of Work
+https://github.com/Ddeepak1/MITM-DNS-Spoofing-Forensics-Playbook
 - **MITM & DNS Spoofing Forensics Playbook** — Captured and filtered suspicious ARP/DNS traffic in Wireshark (`testfire_mitm_74pkts.pcapng`), documented Bettercap logs, IOCs, and remediation steps.
 - **Automated SOC Triage Pipeline** — PowerShell scripts (`parse_events`, `run_ai_triage.ps1`) to parse Windows Event IDs `4624`/`4625` in a VirtualBox lab and generate structured Markdown incident reports.
 - **Endpoint Vulnerability Assessment Lab** — Scanned isolated Windows/Linux VMs using Nmap and Tenable Nessus Essentials, prioritizing findings by CVSS score.
