@@ -1,4 +1,4 @@
-# Hi, I'm Deepak Devadoss (Ddeepak1)
+# Hi, I'm Deepak  (Ddeepak1)
 
 **Aspiring L1 SOC Analyst | Blue Team & Threat Detection Labs**  
 B.E. Computer Science & Engineering (2023) | Tamil Nadu, India  
