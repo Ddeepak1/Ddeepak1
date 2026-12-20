@@ -38,5 +38,5 @@ https://github.com/Ddeepak1/SMB-BruteForce-SOC-Detection
 
 ## Current Status
 - Building repeatable Blue Team detection notes and phishing/header triage playbooks.
-- LinkedIn: https://www.linkedin.com/in/deepak-d-b16728379?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- LinkedIn: [Deepak Devadoss](https://www.linkedin.com/in/deepak-d-b16728379/)
 
